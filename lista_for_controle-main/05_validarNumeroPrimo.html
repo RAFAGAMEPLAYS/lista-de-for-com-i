@@ -1,0 +1,32 @@
+<meta charset="UTF-8">
+<script>
+    /*
+    PROBLEMA: VALIDAR NÚMERO PRIMO
+    Faça um programa que peça para o usuário informar um número. Identifique se o número fornecido pelo usuário é um número primo e apresente na tela.
+    */
+
+    //ENTRADA
+        let numero=Number(prompt("informe um numero"));
+        let primo=true;
+
+
+    //PROCESSAMENTO
+    if(numero<=1){
+        primo=false;
+    }else{
+        for(let i=2;i<numero;i++){
+            if(numero%i===0){
+                primo=false;
+                break;
+            }
+        }
+    }
+if(primo){
+    console.log("e primo");
+}else{
+    console.log("nao e primo");
+}
+
+    //SAÍDA
+
+</script>
